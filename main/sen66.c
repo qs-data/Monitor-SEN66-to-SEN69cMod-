@@ -22,8 +22,8 @@ static const char *TAG = "sen66";
 #define CMD_START_MEASUREMENT   0x0021
 #define CMD_STOP_MEASUREMENT    0x0104
 #define CMD_GET_DATA_READY      0x0202
-#define CMD_READ_VALUES         0x0300
-#define CMD_READ_RAW_VALUES     0x0405 // SEN66: RH, T, VOC ticks, NOx ticks, CO2
+#define CMD_READ_VALUES         0x04B5 // changed from 0x0300 to sensiron published value for SEN69c
+#define CMD_READ_RAW_VALUES     0x0455 // changed from 0x0405 // SEN66: RH, T, VOC ticks, NOx ticks, CO2
 #define CMD_FAN_CLEAN           0x5607
 #define CMD_TEMP_OFFSET         0x60B2
 #define CMD_VOC_ALGO_STATE      0x6181
